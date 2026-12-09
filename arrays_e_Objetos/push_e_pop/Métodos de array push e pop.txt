@@ -1,0 +1,7 @@
+Métodos de array: push e pop
+
+Os métodos de array são muito uteis para manipular os arrays, ou seja, alterar os seus valores de alguma forma;
+
+com o push adicionamos um item ao fim do array 
+
+com o pop temos a remoção de um elemento no fim do array 
