@@ -1,0 +1,5 @@
+Conhecendo melhor o Objeto
+
+Podemos verificar as propriedades de um objeto pelo método Keys de Object
+
+Com o método entries, recebemos arrays dos nomes das propriedades com seus valores
