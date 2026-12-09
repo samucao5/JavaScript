@@ -1,0 +1,7 @@
+Mutação (Mutability)
+
+Outra característica interessante é a mutação, isso ocorre quando criamos um objeto a partir de outro
+
+Este novo objeto, não é novo e sim uma referencia do primeiro
+
+As mudanças dele, podem afetar a copia e vice-versa
