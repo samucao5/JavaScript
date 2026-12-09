@@ -1,0 +1,7 @@
+Métodos
+
+Métodos são como funções, acessamos com notação de ponto e utilizamos() para invocar
+
+Um importante conceito da OOP: Objetos são compostos por métodos e propriedades
+
+Como muitos dados são objetos em JS, temos métodos e propriedades neles
