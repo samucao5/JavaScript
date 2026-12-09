@@ -1,0 +1,9 @@
+Object (Object Literals)
+
+Em JS temos um tipo de dado que e o objeto, mas seu nome e object literals
+
+Isso porque o objeto vem da orientação a Objetos, com outros recursos: instancias, herança
+
+Já o literals possui apenas propriedades e métodos nos mesmos os criamos
+
+O objeto fica em um bloco de {}
