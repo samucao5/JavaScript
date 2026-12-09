@@ -1,0 +1,6 @@
+Loops em Arrays
+
+Algo muito comum é percorrer os arrays através de estruturas de repetição, como for e while;
+
+
+Isso serve para utilizar o resultado de cada um dos elementos de forma simples, sem repetição de código
