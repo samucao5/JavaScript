@@ -1,0 +1,8 @@
+Mais sobre Objetos 
+
+Podemos copiar todas as propriedades de um objeto para outro com o método assign
+
+O Object literal é uma instancia de um objeto, chamado Object
+
+Um object ou array criado com const pode ter seus elementos e propriedades modificados
+
