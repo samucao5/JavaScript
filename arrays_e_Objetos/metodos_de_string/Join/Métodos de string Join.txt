@@ -1,0 +1,5 @@
+Métodos de string: Join
+
+já o join une um array em uma string
+
+podemos colocar um separador também, para formatar a string
