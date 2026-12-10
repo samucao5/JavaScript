@@ -1,0 +1,5 @@
+Métodos de String: padStart
+
+O método padStrat insere um texto no começo da String 
+
+O texto pode ser repetido, de acordo com o segundo argumento ao método, ele determina o máximo de caracteres do texto alvo
