@@ -1,6 +1,0 @@
-Métodos de array: indexOf e lastIndexOf
-
-O método indexOf nos permite encontrar o índice de um elemento, que passamos como argumento para o método
-
-Já o lastIndexOf é utilizado quando há repetições de elementos e precisamos do índice da ultima ocorrência
-
