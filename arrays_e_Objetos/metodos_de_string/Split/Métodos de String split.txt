@@ -1,0 +1,9 @@
+Métodos de String: split
+
+O split divide uma string em um array 
+
+cada elemento será determinado por um separador em comum
+
+Os mais utilizados, são: ponto e virgula, virgula, espaço
+
+
