@@ -1,0 +1,7 @@
+Métodos de array: forEach
+
+o forEach é como uma estrutura for ou while, porem é um método 
+
+Ele percorre cada um dos elementos do array 
+
+Para alguns sua sintaxe pode ser mais simples
