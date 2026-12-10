@@ -1,0 +1,5 @@
+métodos de array: includes
+
+O método includes verifica se o array tem um elemento
+
+utilizamos no array e como argumento colocamos o elemento que buscamos
