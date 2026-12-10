@@ -1,0 +1,5 @@
+métodos de string: repeat
+
+O método repeat repete um texto n vezes
+
+Onde n é o numero que colocamos como seu argumento
