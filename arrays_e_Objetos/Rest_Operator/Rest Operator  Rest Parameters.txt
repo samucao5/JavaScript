@@ -1,0 +1,7 @@
+Rest Operator / Rest Parameters
+
+Rest Operator é caracterizado pelo símbolo ...
+
+Podemos utiliza-lo para receber indefinidos argumentos em uma função
+
+Assim não precisamos declarar exatamente o que vamos receber, deixando a função mais ampla
