@@ -1,0 +1,9 @@
+Métodos de String: Trim
+
+O trim remove tudo que não e texto em uma string
+
+Como: caracteres especiais e espaços em branco
+
+um método interessante para utilizar em sanitização de dados
+
+o método não modifica o texto original
