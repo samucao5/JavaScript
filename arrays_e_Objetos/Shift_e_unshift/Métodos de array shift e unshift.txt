@@ -1,0 +1,7 @@
+Métodos de array: shift e unshift
+
+Ao contrario de pop e push, temos shift e unshift
+
+O método shift remove o primeiro elemento do array 
+
+Já o método unshift adiciona itens ao inicio do array
