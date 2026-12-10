@@ -1,0 +1,7 @@
+Métodos de array:slice
+
+O método slice é utilizado para extrair um array menor de um array maior
+
+O intervalo de elementos é determinado pelos parâmetros, que são: o índice de inicio e o índice de fim
+
+O ultimo elemento é ignorado, se quisermos ele devemos somar 1 ao índice final
