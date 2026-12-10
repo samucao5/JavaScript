@@ -1,0 +1,5 @@
+Métodos de array: reverse
+
+O método reverse inverte os elementos de um array
+
+Este método modifica o array original, então tome cuidado
