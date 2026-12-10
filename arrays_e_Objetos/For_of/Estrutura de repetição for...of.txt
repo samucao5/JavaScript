@@ -1,0 +1,10 @@
+Estrutura de repetição for...of
+
+O for...of é uma estrutura de repetição semelhante ao for, porem mais simples
+
+O numero de repetição é baseado no array utilizado
+
+E podemos nos referir aos elementos sem precisar acessar o índice deles
+
+
+
