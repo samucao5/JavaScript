@@ -1,0 +1,7 @@
+Prototype na pratica 
+
+O recurso fundamental do prototype que temos que entender e o fallback
+
+Quando uma propriedade não existe em um dado/ objeto, ela é procurada no seu ancestral
+
+Ou seja, é por isso que temos acesso a length em strings, por exemplo
