@@ -1,0 +1,9 @@
+Mais sobre classes
+
+Não podemos adicionar propriedades diretamente as classes
+
+Isso precisa ser feito ao inicia-la ou via prototype
+
+Métodos da classe também podem utilizar this para se referir ao objeto instaciado
+
+Os métodos não precisam da palavra function 
