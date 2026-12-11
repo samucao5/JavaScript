@@ -1,0 +1,7 @@
+Classes ES6
+
+NAs versões mais atuais de JS abandonamos as functions e utilizamos as classes
+
+Aqui temos recursos comuns em outras linguagens, como o constructor
+
+Além da instancia por new
