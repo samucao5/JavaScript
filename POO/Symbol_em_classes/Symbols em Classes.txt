@@ -1,0 +1,5 @@
+Symbols em Classes
+
+Quando utilizamos o recurso de Symbol com classe, é possível criar uma propriedade única e imutável
+
+Isso é útil quando há algum dado que se repetira em todos os objetos criados a partir da classe
