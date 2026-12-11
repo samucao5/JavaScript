@@ -1,0 +1,11 @@
+O que é orientação a objetos?
+
+Um Paradigma de programação, uma outra forma de programar
+
+Utilizando objetos como seu principal principio
+
+A maioria dos software é desenvolvido neste paradigma
+
+Frameworks e bibliotecas de front-end também são desenvolvidos com POO
+
+estávamos desenvolvendo no modo procedural
