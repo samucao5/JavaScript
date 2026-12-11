@@ -1,0 +1,8 @@
+Operador instanceof
+
+Assim como o typeof que verifica o tipo, temos o operador instanceof
+
+Que verifica se um objeto é pai de outro, para ter certeza da ancestralidade
+
+Isso é verificado com objeto => classe, e não através das classes
+
