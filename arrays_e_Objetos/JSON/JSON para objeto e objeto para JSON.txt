@@ -1,0 +1,7 @@
+JSON para objeto e objeto para JSON
+
+Na maioria das vezes vamos precisar converter objetos para JSON
+
+OU um JSON para um objeto JavaScript valido
+
+Utilizamos o objeto JSON e os métodos stringify e parse
