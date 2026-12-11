@@ -1,0 +1,5 @@
+Destructuring em Array
+
+O destructuring também pode ser utilizado para desestruturar um array em variáveis
+
+A sintaxe é um pouco diferente, agora utilizaremos colchetes, e não temos nome das chaves
