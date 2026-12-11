@@ -1,0 +1,7 @@
+mais sobre o Prototype
+
+Quando criamos um objeto a partir de outro, este outro sera o prototype do objeto criado
+
+Porem também herdara as características do objeto pai, se não for um objeto, herda de object 
+
+Esta e a cadeira do prototype
