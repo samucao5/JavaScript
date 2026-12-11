@@ -1,0 +1,8 @@
+Override nas propriedades via Prototype
+
+As instancias dos objetos são criadas baseadas nas classes
+
+Ou seja, as propriedades têm os valores definidos no construtor ou por métodos
+
+para altera-los podemos utilizar o prototype
+
