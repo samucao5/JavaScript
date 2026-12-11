@@ -1,0 +1,5 @@
+Destructuring em objetos
+
+O destructuring é uma funcionalidade que nos permite desestruturar algum dado
+
+No caso dos objetos, é possível criar variáveis a partir das suas propriedades, com uma simples sintaxe
