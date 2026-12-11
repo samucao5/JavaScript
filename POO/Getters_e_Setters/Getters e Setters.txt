@@ -1,0 +1,11 @@
+Getters e Setters 
+
+Os Gatters e Setters são bem famosos na orientação a Objetos
+
+O get é um método utilizado para exibir o valor de algum propriedade
+
+E o set é utilizado para alterar o valor
+
+Através de métodos, temos um bloco de código para transformação de dados
+
+
