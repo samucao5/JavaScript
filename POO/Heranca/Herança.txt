@@ -1,0 +1,8 @@
+Herança 
+
+Uma classe pode herdar propriedades de outra por meio de herança
+
+utilizamos a palavra chave extends, para adicionar a classe que vai trazer as propriedades
+
+E super para enviar os valores para a classe pai
+
