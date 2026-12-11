@@ -1,0 +1,10 @@
+Sobre o Prototype
+
+Prototype é um recurso que faz parte da arquitetura de JavaScript
+
+É uma espécie de herança, onde objetos pais herdam propriedades e métodos aos filhos
+
+Por isso muitos dados são considerados objetos e temos objetos como: String, Number e outros
+
+Ou seja, cada dado tem um objeto pai herdou características pelo prototype
+
