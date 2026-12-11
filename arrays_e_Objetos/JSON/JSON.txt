@@ -1,0 +1,11 @@
+JSON
+
+O JSON, JavaScript Object Notation, é um dado em formato de texto
+
+Utilizamos para comunicação entre API e Front-end
+
+Sua formatação é rigorosa, se for mal feita o dado é invalidado e não conseguimos comunicação
+
+seu formato lembra os object literals
+
+Regras: apenas aspas duplas e não aceita comentários
