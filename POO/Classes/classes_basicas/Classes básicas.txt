@@ -1,0 +1,9 @@
+Classes básicas 
+
+Os prototypes são originados de uma classe
+
+Que é o molde dos objetos, nela definimos os métodos e propriedades
+
+JavaScript já possui suas classes, porem podemos criar as nossas
+
+Isso é essencial para a Orientação a Objetos
