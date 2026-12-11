@@ -1,0 +1,7 @@
+Classes baseadas em funções construtoras
+
+Utilizando funções como classes, conseguimos iniciar as propriedades com a criação do objeto
+
+Chamamos de função construtora, este recurso
+
+O construtor tem como objetivo instanciar um objeto, ou seja, criar um novo objeto
