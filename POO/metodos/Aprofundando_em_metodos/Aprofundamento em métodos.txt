@@ -1,0 +1,7 @@
+Aprofundamento em métodos 
+
+OS métodos são utilizados para interagir também com as propriedades do seu objeto
+
+Podemos exibir elas ou modifica-las 
+
+podemos nos referenciar com o próprio objeto com a palavra reservada this
