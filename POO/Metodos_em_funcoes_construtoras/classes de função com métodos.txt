@@ -1,0 +1,7 @@
+classes de função com métodos
+
+para adicionar métodos antes da criação do objeto podemos acessar o prototype e coloca-los lá
+
+Esta é basicamente a essência de JavaScript
+
+Porem com a evolução da linguagem outros recursos foram criados e o que veremos nas próximas aulas
