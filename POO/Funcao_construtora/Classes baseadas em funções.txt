@@ -1,0 +1,8 @@
+Classes baseadas em funções
+
+Este recurso é semelhante ao anterior, mas como uma nova palavra chave: a new
+
+Em varias linguagens o new é utilizado para instanciar novos objetos, em JS isso também acontece
+
+E eles podem partir de funções
+
