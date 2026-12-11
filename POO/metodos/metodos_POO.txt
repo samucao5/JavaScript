@@ -1,0 +1,7 @@
+Métodos 
+
+Métodos podem ser adicionados aos objetos 
+
+Eles são como propriedades, mas contem uma função 
+
+Invocamos os métodos do mesmo modo que funções
