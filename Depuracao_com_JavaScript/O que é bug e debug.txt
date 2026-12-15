@@ -1,0 +1,7 @@
+O que é bug e debug?
+
+Bug: um problema que ocorreu no código, muitas vezes por erro do programador, impede o funcionamento do software
+
+Debug: Método de encontrar e resolver o bug, em javaScript temos diversas estratégias para isso
+
+Validação: Técnicas utilizadas para ter o mínimo possível de bugs no software
