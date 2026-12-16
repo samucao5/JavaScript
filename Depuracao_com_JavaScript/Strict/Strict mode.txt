@@ -1,0 +1,10 @@
+Strict mode
+
+O strict é um modo de desenvolvimento que deixa o JS mais rigoroso na hora de programar
+
+Deve ser declarado no topo do arquivo ou de funções
+
+O strict não limita os recursos de JS, ele baliza a forma que você programa
+
+Bibliotecas famosas são todas feitas em strict
+
