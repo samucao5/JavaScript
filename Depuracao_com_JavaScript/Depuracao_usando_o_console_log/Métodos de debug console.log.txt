@@ -1,0 +1,5 @@
+Métodos de debug: console.log
+
+O método log de console é utilizado para debug
+
+Utilizamos diversas vezes nos nossos exemplos
