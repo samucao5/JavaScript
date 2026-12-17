@@ -1,0 +1,5 @@
+Método de debug: debugger
+
+O debugger é uma instrução que nos permite o debug no console do navegador
+
+Podemos evidenciar os valores das variáveis em tempo real e com o programa executando, o que ajuda bastante 
