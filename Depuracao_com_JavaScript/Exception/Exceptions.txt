@@ -1,0 +1,7 @@
+Exceptions
+
+AS exceptions são erros que nós geramos no programa
+
+Este recurso faz o programa ser abortado, ou seja, ele não continua sua execução
+
+Utilizamos a expressão throw new Error, com a mensagem de erro como argumento
