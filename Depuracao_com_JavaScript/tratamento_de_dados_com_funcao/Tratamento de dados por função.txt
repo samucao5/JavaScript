@@ -1,0 +1,5 @@
+Tratamento de dados por função
+
+Nunca podemos confiar no dado que é passado pelo usuário
+
+Sempre devemos criar validações e tratamento para os mesmos 
