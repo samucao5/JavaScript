@@ -1,0 +1,6 @@
+Assertions
+
+Assertions são quando os tratamentos de valores passados pelos usuário, geram um erro
+
+Porem este recursos tem como objetivo nos ajudar no desenvolvimento do programa, ou seja, seria algo para os devs e não os usuários
+
