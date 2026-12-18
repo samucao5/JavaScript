@@ -1,0 +1,7 @@
+Try Catch
+
+Try Catch é um recurso famoso nas linguagens de programação
+
+Onde tentamos executar algo em try, e se um erro ocorrer ele cai no bloco do catch
+
+Útil tanto para debug, como também no desenvolvimento de uma aplicação solida
