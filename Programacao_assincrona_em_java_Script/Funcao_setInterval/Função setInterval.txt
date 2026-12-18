@@ -1,0 +1,7 @@
+Função setInterval
+
+A função setInterval é semelhante a setTimeout, ela é executada após um tempo
+
+Porem ela não para de ser executada, temos a sua chamada definida pelo tempo de espera na execução
+
+É como um loop infinito com execução de tempo controlada
