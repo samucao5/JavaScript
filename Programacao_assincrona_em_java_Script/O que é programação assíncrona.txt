@@ -1,0 +1,9 @@
+O que é programação assíncrona?
+
+A programação assíncrona precisa ser utilizada quando as respostas não são obtidas de forma imediata no programa
+
+Chamada a uma API são assíncrona, não sabemos quanto tempo a resposta pode demorar
+
+Até agora utilizamos só instruções síncronas
+
+Na programação assíncrona as execuções não ocorrem em formato de fila, e sim no seu tempo
