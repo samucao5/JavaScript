@@ -1,0 +1,7 @@
+Função setTimeout
+
+A função setTimeout faz parte da programação assíncrona
+
+Pois estabelecemos uma ação para ser executada após um certo tempo
+
+Ou seja, o código continua rodando e depois temos a execução da função
